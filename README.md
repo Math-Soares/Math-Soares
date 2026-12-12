@@ -4,8 +4,7 @@ Técnico em Informática pelo IFAL (Campus Arapiraca). Desenvolvo aplicações w
 
 ## Projetos
 
-**[AI-Comprovantes](https://github.com/Math-Soares/AI-Comprovantes)**
-Sistema de controle de mensalidades PIX com recebimento de comprovantes via WhatsApp ou upload web, leitura com IA, fila de revisão e matriz anual. Construído em monorepo TypeScript com Hono, React, Tailwind CSS, Drizzle/libSQL, Groq e Baileys.
+**[AI-Comprovantes](https://github.com/Math-Soares/AI-Comprovantes):** sistema de controle de mensalidades PIX com recebimento de comprovantes via WhatsApp ou upload web, leitura com IA, fila de revisão e matriz anual. Construído em monorepo TypeScript com Hono, React, Tailwind CSS, Drizzle/libSQL, Groq e Baileys.
 
 - **[Previsão do Tempo](https://github.com/Math-Soares/projeto-final-pmob-913):** aplicativo mobile em Flutter e Dart desenvolvido no IFAL.
 - **[Gestão de Venda de Ingressos](https://github.com/Math-Soares/gestao-venda-ingressos):** aplicação desktop em Java para controle de vendas e regras de negócio.
